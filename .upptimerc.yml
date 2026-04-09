@@ -1,0 +1,55 @@
+owner: faint45
+repo: zhewei-status
+
+sites:
+  - name: 築未官網
+    url: https://store.zhe-wei.net
+    icon: https://store.zhe-wei.net/favicon.svg
+
+  - name: API Gateway
+    url: https://api.zhe-wei.net/health
+
+  - name: AI Commander
+    url: https://commander.zhe-wei.net/health
+
+  - name: Bridge AI
+    url: https://bridge.zhe-wei.net/health
+
+  - name: 3D Recon
+    url: https://threed.zhe-wei.net/health
+
+  - name: Video Gen
+    url: https://video.zhe-wei.net/health
+
+  - name: CodeSim
+    url: https://codesim.zhe-wei.net/health
+
+  - name: 防災 AI
+    url: https://disaster.zhe-wei.net
+
+  - name: 地震警報
+    url: https://earthquake.zhe-wei.net
+
+  - name: n8n 自動化
+    url: https://n8n.zhe-wei.net
+
+status-website:
+  cname: status.zhe-wei.net
+  name: 築未科技服務狀態
+  theme: dark
+  introTitle: "築未科技 — 服務狀態監控"
+  introMessage: "即時監控所有 AI 服務的運行狀態。如有異常請聯繫 hello@zhe-wei.net"
+  navbar:
+    - title: 官網
+      href: https://store.zhe-wei.net
+    - title: API 文件
+      href: https://store.zhe-wei.net/docs
+
+user-agent: "Upptime Bot"
+
+workflowSchedule:
+  uptime: "*/5 * * * *"
+  graphs: "0 */6 * * *"
+  response-time: "0 */6 * * *"
+  static-site: "0 1 * * *"
+  summary: "0 0 * * *"
